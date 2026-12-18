@@ -36,6 +36,7 @@ var NAVTREE =
       [ "Architecture and Rationale", "md_docs_2rationale.html", null ],
       [ "Using QDMI with CMake", "md_docs_2installation.html", null ],
       [ "Examples", "md_docs_2examples.html", null ],
+      [ "Device Tutorial", "md_docs_2tutorial.html", null ],
       [ "Template", "md_docs_2templates.html", null ],
       [ "Device Testing", "md_docs_2testing.html", null ]
     ] ],
@@ -63,7 +64,7 @@ var NAVTREE =
 var NAVTREEINDEX =
 [
 "client_8h.html",
-"group__client__query__interface.html#ga3ed6ddec5adc23e3b08706807dda8430"
+"group__client__job__interface.html#gga8f2f468604e24bab4c86cdb781b879bba95c21c814e579b6ac1d736ba57d69287"
 ];
 
 const SYNCONMSG = 'click to disable panel synchronization';
